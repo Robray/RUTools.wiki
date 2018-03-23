@@ -1,4 +1,4 @@
-Serializing files is something that could be very handy in some situations. I made this serializer script to have a simple way of serializing data with a bit of security behind.
+Serializing files is something that could be very handy in some situations. I made this serializer script for a simple way of serializing data with a bit of security behind.
 
 #### Serializer.cs:
 This class is the one responsible for the file serialization. It can handle corrupted files and have an encryption option.
