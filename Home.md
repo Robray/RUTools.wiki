@@ -17,6 +17,18 @@ The dependency order if the following: Systems > Tools > Utilities. Meaning that
     * CEvent
     * Observer
     * ObjectPool
+    * Serializer
     * Singleton
+
+## **Work In Progress**
+
 * System
-    * WIP
+    * TargetAction
+    * TargetCollector
+    * SceneLoader
+    * SoundManager
+    * BezierCurve
+    * CameraBehaviour
+    * Localization
+    * FXController
+    * GameSaver
