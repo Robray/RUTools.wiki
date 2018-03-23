@@ -1,4 +1,4 @@
-There are 2 implementations of the famous singleton pattern for Unity.
+Here are 2 implementations of the famous singleton pattern for Unity.
 
 #### Singleton.cs:
 This script can be used for any non-monobehaviour class. You just have to derive from it and your class becomes a persistent singleton.
