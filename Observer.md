@@ -4,7 +4,7 @@ The observer pattern is an alternative to the CEvent system if you don't want to
 Observers contain the functions that will be called when the event is dispatched.
 
 #### Observable.cs:
-Observables are the object that are doing the event dispatching and notifying every subscribed observers that their functions must be invoked.
+Observables are the object that are doing the event dispatching and notifying every subscribed observer that their functions must be invoked.
 
 ![](https://i.imgur.com/OYT5Kv1.jpg)
 
