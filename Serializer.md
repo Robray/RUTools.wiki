@@ -11,4 +11,4 @@ To use the serializer you will need a data converter, which job would be to conv
 
 ![](https://i.imgur.com/Jrsz6cH.jpg)
 
-For more information check out the event demo ([example script](https://github.com/Robray/RUTools/blob/master/Assets/RUTools/Demo/Tools/Serialization/SerializationExample1.cs)).
+For more information check out the serializer demo ([example script](https://github.com/Robray/RUTools/blob/master/Assets/RUTools/Demo/Tools/Serialization/SerializationExample1.cs)).
