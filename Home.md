@@ -15,9 +15,9 @@ The dependency order if the following: Systems > Tools > Utilities. Meaning that
     * [CoroutineProgress](https://github.com/Robray/RUTools/wiki/CoroutineProgress)
 * Tools
     * [CEvent](https://github.com/Robray/RUTools/wiki/CEvent)
-    * Observer
-    * ObjectPool
-    * Serializer
+    * [Observer](https://github.com/Robray/RUTools/wiki/Observer)
+    * [ObjectPool](https://github.com/Robray/RUTools/wiki/ObjectPool)
+    * [Serializer](https://github.com/Robray/RUTools/wiki/Serializer)
     * [Singleton](https://github.com/Robray/RUTools/wiki/Singleton)
 
 ## **Work In Progress**
