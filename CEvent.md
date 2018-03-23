@@ -18,4 +18,4 @@ Interface that must be implemented for any data class that should be sent throug
 
 ![](https://i.imgur.com/OYT5Kv1.jpg)
 
-For more information check out the demo ([example script](https://github.com/Robray/RUTools/blob/master/Assets/RUTools/Demo/Tools/Event/EventsExample1.cs)).
+For more information check out the event demo ([example script](https://github.com/Robray/RUTools/blob/master/Assets/RUTools/Demo/Tools/Event/EventsExample1.cs)).
