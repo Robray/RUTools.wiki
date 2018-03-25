@@ -25,12 +25,13 @@ The dependency order if the following: Systems > Tools > Utilities. Meaning that
 
 * Utilities
     * ObjectID
+* Tools
+    * BezierCurve
+    * Localization
 * System
     * TargetAction
     * SceneLoader
     * SoundManager
-    * BezierCurve
     * CameraBehaviour
-    * Localization
     * FXController
     * GameSaver
