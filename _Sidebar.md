@@ -9,3 +9,4 @@
     * [ObjectPool](https://github.com/Robray/RUTools/wiki/ObjectPool)
     * [Serializer](https://github.com/Robray/RUTools/wiki/Serializer)
     * [Singleton](https://github.com/Robray/RUTools/wiki/Singleton)
+    * [Collision Collector](https://github.com/Robray/RUTools/wiki/Collision-Collector)
