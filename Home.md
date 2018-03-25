@@ -11,12 +11,12 @@ The dependency order if the following: Systems > Tools > Utilities. Meaning that
 ## **Contents**
 
 * Utilities
-    * [FPS Display](https://github.com/Robray/RUTools/wiki/FPSDisplay)
-    * [Coroutine Progress](https://github.com/Robray/RUTools/wiki/CoroutineProgress)
+    * [FPS Display](https://github.com/Robray/RUTools/wiki/FPS-Display)
+    * [Coroutine Progress](https://github.com/Robray/RUTools/wiki/Coroutine-Progress)
 * Tools
     * [CEvent](https://github.com/Robray/RUTools/wiki/CEvent)
     * [Observer](https://github.com/Robray/RUTools/wiki/Observer)
-    * [Object Pool](https://github.com/Robray/RUTools/wiki/ObjectPool)
+    * [Object Pool](https://github.com/Robray/RUTools/wiki/Object-Pool)
     * [Serializer](https://github.com/Robray/RUTools/wiki/Serializer)
     * [Singleton](https://github.com/Robray/RUTools/wiki/Singleton)
     * [Collision Collector](https://github.com/Robray/RUTools/wiki/Collision-Collector)
