@@ -10,3 +10,5 @@ This script is used as a component and needs a [TargetCollector](https://github.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/8873667/37909044-283cb23c-310a-11e8-98e0-d3a2a7da8b76.gif">
 </p>
+
+For more information check out the target action demo ([example script](https://github.com/Robray/RUTools/blob/master/Assets/RUTools/Demo/Systems/Action/TargetAction/TargetActionExample1.cs)).
