@@ -31,7 +31,6 @@ The dependency order if the following: Systems > Tools > Utilities. Meaning that
     * BezierCurve
     * Localization
 * System
-    * TargetAction
     * SceneLoader
     * SoundManager
     * CameraBehaviour
