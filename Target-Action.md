@@ -8,7 +8,7 @@ For example: it could be used for a fireball that should hit every enemy on its 
 This script is used as a component and needs a [TargetCollector](https://github.com/Robray/RUTools/wiki/Collision-Collector) to work. It can be configured to a lot of different situations, you can change the lifetime, the number of times that a target can be affected, the looped callback interval and more.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/8873667/37909044-283cb23c-310a-11e8-98e0-d3a2a7da8b76.gif">
+  <img src="https://user-images.githubusercontent.com/8873667/37920559-7d500f86-3127-11e8-9723-b696237d154f.gif">
 </p>
 
 For more information check out the target action demo ([example script](https://github.com/Robray/RUTools/blob/master/Assets/RUTools/Demo/Systems/Action/TargetAction/TargetActionExample1.cs)).
