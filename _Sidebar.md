@@ -12,3 +12,4 @@
     * [Collision Collector](https://github.com/Robray/RUTools/wiki/Collision-Collector)
 * Systems
     * [Target Action](https://github.com/Robray/RUTools/wiki/Target-Action)
+    * [FX Controller](https://github.com/Robray/RUTools/wiki/FX-Controller)
