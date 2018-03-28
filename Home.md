@@ -35,5 +35,4 @@ The dependency order if the following: Systems > Tools > Utilities. Meaning that
     * SceneLoader
     * SoundManager
     * CameraBehaviour
-    * FXController
     * GameSaver
