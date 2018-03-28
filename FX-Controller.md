@@ -1,4 +1,5 @@
 This system's goal is to synchronize multiple effects and to make the whole thing reusable. It can be used in situations where you need to launch a lot of independent effects and you would like the ability to stop and replay them whenever you want. The system is meant to be used independently from any type of entity, for instance:
+
 Imagine having a HitFX system that contains particle effects, blood decals appearing on the ground, and some other custom effects. The system can be pooled and when an entity is hit, you can take this HitFX from the pool and place it where you need. When the system ends, it will automatically go back in the pool.
 
 #### FXController.cs:
